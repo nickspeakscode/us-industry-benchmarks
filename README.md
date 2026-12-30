@@ -22,6 +22,8 @@ Compiled by [Sumlino](https://sumlino.app/industry-benchmarks), software that he
 
 ## Files
 
+Net and gross margin side by side: [net profit margin by industry](https://sumlino.app/net-profit-margin-by-industry).
+
 | File | What it holds | Source |
 | --- | --- | --- |
 | [all-measures.csv](data/all-measures.csv) | Every figure below, one row per industry | IRS and Census |
