@@ -18,7 +18,7 @@ Compiled by [Sumlino](https://sumlino.app/industry-benchmarks), software that he
 | [Trucking](https://sumlino.app/trucking-profit-margin) | 3% | 23.3% |
 | [Car dealership](https://sumlino.app/car-dealership-profit-margin) | 2.7% | 7.3% |
 
-`*` A wider IRS group that includes this industry. The IRS does not report it alone.
+\* A wider IRS group that includes this industry. The IRS does not report it alone.
 
 ## Files
 
@@ -50,7 +50,7 @@ Compiled by [Sumlino](https://sumlino.app/industry-benchmarks), software that he
 
 ## Reuse
 
-The source figures are US government data. This compilation is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit it as:
+Free to use. The source figures are US government data. Please credit this compilation as:
 
 > Sumlino, US industry benchmarks, from IRS Statistics of Income 2023 and the 2022 Economic Census. https://sumlino.app/industry-benchmarks
 
