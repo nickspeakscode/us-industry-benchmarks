@@ -1,0 +1,68 @@
+Industry,Payroll as a percentage of revenue (%),Source row,NAICS,Period,Source,Page
+Staffing agency,66.2,Employment Services,5613,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/staffing-agency-profit-margin
+Skilled home health care,48.8,Home Health Care Services,6216,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/home-health-care-profit-margin
+Child care,47.7,Child Care Services,624410,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/child-care-profit-margin
+Beauty salon,44.9,Beauty Salons,812112,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/salon-or-spa-profit-margin
+Cleaning and janitorial,43.7,Janitorial Services,561720,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/cleaning-and-janitorial-profit-margin
+Pet grooming and boarding,43.7,Pet Care (except Veterinary) Services,812910,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/pet-grooming-and-boarding-profit-margin
+Nursing and residential care,43.1,Nursing and Residential Care Facilities,623,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/nursing-and-residential-care-profit-margin
+"Therapy, chiropractic and other practitioners",41.5,Offices of other health practitioners,6213,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/therapy-chiropractic-and-other-practitioners-profit-margin
+Medical practice,41.4,Offices of Physicians,6211,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/medical-practice-profit-margin
+Accounting,41.3,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",5412,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/accounting-profit-margin
+IT services,39.6,Computer Systems Design and Related Services,5415,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/it-services-profit-margin
+Residential property management,39.4,Residential Property Managers,531311,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/property-management-profit-margin
+Outpatient clinic,39.1,Outpatient Care Centers,6214,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/outpatient-clinic-profit-margin
+Architecture and engineering,38.8,"Architectural, Engineering, and Related Services",5413,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/architecture-and-engineering-profit-margin
+Consulting,37.8,"Management, Scientific, and Technical Consulting Services",5416,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/consulting-profit-margin
+Veterinary practice,36.9,Veterinary Services,541940,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/veterinary-practice-profit-margin
+Dental practice,36.6,Offices of Dentists,621210,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/dental-practice-profit-margin
+Law firm,36.6,Legal Services,5411,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/law-firm-profit-margin
+Pest control,36.4,Exterminating and Pest Control Services,561710,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/pest-control-profit-margin
+Full-service restaurant,34.7,Full-Service Restaurants,722511,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/full-service-restaurant-profit-margin
+Insurance agency,34.3,Insurance Agencies and Brokerages,524210,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/insurance-agency-profit-margin
+Investment advice,32.8,Other financial investment activities,5239,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/investment-advice-profit-margin
+Landscaping,32.8,Landscaping Services,561730,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/landscaping-profit-margin
+Marketing and advertising agency,31.9,"Advertising, Public Relations, and Related Services",5418,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/marketing-and-advertising-agency-profit-margin
+Gym or fitness studio,31.8,Fitness and Recreational Sports Centers,713940,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/gym-or-fitness-studio-profit-margin
+Machine shop,30.4,Machine Shops,332710,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/machine-shop-profit-margin
+Bar,29.6,Drinking Places (Alcoholic Beverages),7224,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/bar-profit-margin
+Portrait photography,28.4,"Photography Studios, Portrait",541921,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/photography-studio-profit-margin
+Electrical,27.9,Electrical Contractors and Other Wiring Installation Contractors,238210,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/electrical-profit-margin
+Dry cleaning and laundry,27.5,Drycleaning and Laundry Services,8123,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/dry-cleaning-and-laundry-profit-margin
+Coffee and snack shop,27.3,Snack and Nonalcoholic Beverage Bars,722515,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/coffee-and-snack-shop-profit-margin
+Plumbing and HVAC,27.1,"Plumbing, Heating, and Air-Conditioning Contractors",238220,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/plumbing-and-hvac-profit-margin
+Funeral home,26.2,Death Care Services,8122,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/funeral-home-profit-margin
+Quick-service restaurant,26.2,Limited-Service Restaurants,722513,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/quick-service-restaurant-profit-margin
+Design studio,25.8,Specialized design services,5414,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/industry-benchmarks
+"Drywall, flooring and painting",25.3,Building finishing contractors,2383,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/drywall-flooring-and-painting-profit-margin
+Hotel or motel,23.9,Hotels (except Casino Hotels) and Motels,721110,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/hotel-or-motel-profit-margin
+Printing,23.4,Printing and Related Support Activities,3231,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/printing-profit-margin
+Trucking,23.3,Truck Transportation,484,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/trucking-profit-margin
+Travel agency,23.1,Travel Arrangement and Reservation Services,5615,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/travel-agency-profit-margin
+Waste and remediation,23,Waste Management and Remediation Services,562,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/waste-and-remediation-profit-margin
+Excavation and site work,21.5,Site Preparation Contractors,238910,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/excavation-and-site-work-profit-margin
+Furniture making,20.9,Furniture and Related Product Manufacturing,337,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/furniture-making-profit-margin
+Heavy and civil construction,20.9,Heavy and Civil Engineering Construction,237,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/heavy-and-civil-construction-profit-margin
+Mortgage and loan broker,20.7,Activities related to credit intermediation,5223,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/mortgage-and-loan-broker-profit-margin
+Roofing,19.3,Roofing Contractors,238160,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/roofing-profit-margin
+Real estate brokerage,17.6,Offices of Real Estate Agents and Brokers,531210,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/real-estate-brokerage-profit-margin
+Equipment rental,17.1,Commercial and Industrial Machinery and Equipment Rental and Leasing,5324,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/equipment-rental-profit-margin
+Metal fabrication,16.9,Architectural and Structural Metals Manufacturing,3323,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/metal-fabrication-profit-margin
+Bakery,15.9,Bakeries and Tortilla Manufacturing,3118,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/bakery-profit-margin
+Video production,15.4,Motion Picture and Video Production,512110,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/video-production-profit-margin
+Auto parts and tire store,14.9,"Automotive Parts, Accessories, and Tire Retailers",4413,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/auto-parts-and-tire-store-profit-margin
+Plastics manufacturing,14.8,Plastics product manufacturing,3261,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/plastics-manufacturing-profit-margin
+Brewery,14.1,Breweries,312120,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/brewery-profit-margin
+Hardware store,12.8,Hardware Retailers,444140,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/industry-benchmarks
+Furniture and home store,11.4,Furniture and Home Furnishings Retailers,4491,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/furniture-and-home-store-profit-margin
+Clothing store,10.6,"Clothing, Clothing Accessories, Shoe, and Jewelry Retailers",458,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/clothing-store-profit-margin
+Grocery and specialty food,10.2,Food and Beverage Retailers,445,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/grocery-and-specialty-food-profit-margin
+Building construction,9.9,Construction of Buildings,236,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/building-construction-profit-margin
+Machinery and equipment wholesale,8.4,"Machinery, Equipment, and Supplies Merchant Wholesalers",4238,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/machinery-and-equipment-wholesale-profit-margin
+Plumbing and HVAC supply,7.4,"Hardware, and Plumbing and Heating Equipment and Supplies Merchant Wholesalers",4237,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/plumbing-and-hvac-supply-profit-margin
+Car dealership,7.3,Automobile dealers,4411,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/car-dealership-profit-margin
+Liquor store,7.2,"Beer, Wine, and Liquor Retailers",445320,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/industry-benchmarks
+Pharmacy and health store,7.2,Health and Personal Care Retailers,456,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/pharmacy-and-health-store-profit-margin
+Electronics and appliance store,6.8,Electronics and Appliance Retailers,4492,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/industry-benchmarks
+Building materials wholesale,6.1,Lumber and Other Construction Materials Merchant Wholesalers,4233,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/building-materials-wholesale-profit-margin
+Food distribution,4.2,Grocery and Related Product Merchant Wholesalers,4244,2022,https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM,https://sumlino.app/food-distribution-profit-margin
