@@ -10,7 +10,7 @@ Building construction,4.8,6.2,18.5,9.9,784812,1.51,0.99,44.8,0.2,0.8,1.01,No,htt
 Building materials wholesale,7.6,8.1,,6.1,1211696,2.74,1.53,34.5,0.4,1.6,1.04,No,https://sumlino.app/building-materials-wholesale-profit-margin
 Car dealership,2.7,3.3,13.1,7.3,1012448,1.62,0.56,10.3,0.8,1,0.62,No,https://sumlino.app/car-dealership-profit-margin
 Catering and food service,5,8.5,60.4,,,2.26,1.69,,1.5,6.6,1.17,Yes,https://sumlino.app/catering-and-food-service-profit-margin
-Child care,9.8,14,,47.7,58235,,,16.3,0.9,3.6,1.31,Yes,https://sumlino.app/child-care-profit-margin
+Child care,9.8,14,,47.7,58235,,2.43,16.3,0.9,3.6,1.31,Yes,https://sumlino.app/child-care-profit-margin
 Cleaning and janitorial,8.7,12.8,,43.7,62969,2.13,1.69,22.3,1,2.3,1.21,Yes,https://sumlino.app/cleaning-and-janitorial-profit-margin
 Clothing store,5.1,,45.1,10.6,251388,,,,3.8,6.3,1.38,No,https://sumlino.app/clothing-store-profit-margin
 Coffee and snack shop,5,8.5,60.4,27.3,63621,2.26,1.69,,1.5,6.6,1.17,Yes,https://sumlino.app/coffee-and-snack-shop-profit-margin
@@ -37,16 +37,16 @@ Hosting,12.3,,59,,,2.03,1.67,46.7,1.6,2.3,1.82,No,https://sumlino.app/hosting-pr
 Hotel or motel,8.6,18.6,,23.9,145584,2.69,1.74,,1.1,3.8,2.82,Yes,https://sumlino.app/hotel-or-motel-profit-margin
 IT services,10,13.5,68.7,39.6,265342,2.17,1.82,31.9,0.7,1.2,1.66,No,https://sumlino.app/it-services-profit-margin
 Insurance agency,22.1,27.1,,34.3,234010,,,21.2,2.7,3.8,,No,https://sumlino.app/insurance-agency-profit-margin
-Investment advice,30.5,40.8,,32.8,637895,,,63.8,2.1,2.9,,Yes,https://sumlino.app/investment-advice-profit-margin
+Investment advice,30.5,40.8,,32.8,637895,,1.83,63.8,2.1,2.9,,Yes,https://sumlino.app/investment-advice-profit-margin
 Landscaping,8.7,12.8,,32.8,139314,2.13,1.69,22.3,1,2.3,1.21,Yes,https://sumlino.app/landscaping-profit-margin
-Law firm,23,28.6,,36.6,267560,,,6.9,3.4,3.5,2.9,No,https://sumlino.app/law-firm-profit-margin
+Law firm,23,28.6,,36.6,267560,,1.23,6.9,3.4,3.5,2.9,No,https://sumlino.app/law-firm-profit-margin
 Liquor store,,,23.9,7.2,370444,,,,0.2,4.9,,No,https://sumlino.app/industry-benchmarks
 Machine shop,11.1,13.7,40.2,30.4,197961,3.11,1.9,38.9,0.4,2,1.8,Yes,https://sumlino.app/machine-shop-profit-margin
 Machinery and equipment wholesale,6.1,7.6,,8.4,948543,2.05,0.83,35.2,0.4,1.2,0.84,No,https://sumlino.app/machinery-and-equipment-wholesale-profit-margin
 Marketing and advertising agency,8.4,11,,31.9,255156,1.62,1.35,27.3,2.5,1.4,1.14,No,https://sumlino.app/marketing-and-advertising-agency-profit-margin
 Medical practice,13.3,18.1,,41.4,231650,1.93,1.6,6,0.7,4.3,1.24,No,https://sumlino.app/medical-practice-profit-margin
 Metal fabrication,10.8,12.2,35.1,16.9,361898,2.37,1.66,51.8,0.2,1.9,1.2,No,https://sumlino.app/metal-fabrication-profit-margin
-Mortgage and loan broker,13.2,26,,20.7,460215,,,86.8,2.9,4.8,6.38,No,https://sumlino.app/mortgage-and-loan-broker-profit-margin
+Mortgage and loan broker,13.2,26,,20.7,460215,,1.4,86.8,2.9,4.8,6.38,No,https://sumlino.app/mortgage-and-loan-broker-profit-margin
 Nursing and residential care,3.2,8.1,,43.1,,1.33,0.99,42,0.4,5.8,0.95,Yes,https://sumlino.app/nursing-and-residential-care-profit-margin
 Outpatient clinic,14.4,,,39.1,169898,,,,1.4,4.4,1.9,No,https://sumlino.app/outpatient-clinic-profit-margin
 Pest control,8.7,12.8,,36.4,134898,2.13,1.69,22.3,1,2.3,1.21,Yes,https://sumlino.app/pest-control-profit-margin
@@ -59,13 +59,13 @@ Portrait photography,14.7,18.5,,28.4,106064,2.65,2.13,22.2,1.1,3.2,2.02,Yes,http
 Printing,8.1,11.5,41.8,23.4,239572,2.29,1.67,36.1,0.6,2.9,1.1,No,https://sumlino.app/printing-profit-margin
 Quick-service restaurant,5,8.5,60.4,26.2,74390,2.26,1.69,,1.5,6.6,1.17,Yes,https://sumlino.app/quick-service-restaurant-profit-margin
 Real estate brokerage,21.8,31.8,,17.6,396667,,,6.8,4.4,3.5,3.21,No,https://sumlino.app/real-estate-brokerage-profit-margin
-Residential property management,12.5,28.7,,39.4,132735,,,44.9,3.2,5.5,4.49,Yes,https://sumlino.app/property-management-profit-margin
+Residential property management,12.5,28.7,,39.4,132735,,1.15,44.9,3.2,5.5,4.49,Yes,https://sumlino.app/property-management-profit-margin
 Roofing,8.3,10.5,37.4,19.3,323721,2.09,1.69,35.5,0.5,2.4,1.1,Yes,https://sumlino.app/roofing-profit-margin
 School or training,12.3,,,,,2.11,1.71,23.5,2.3,7.4,1.94,No,https://sumlino.app/school-or-training-profit-margin
-Skilled home health care,9.8,14,,48.8,73123,,,16.3,0.9,3.6,1.31,Yes,https://sumlino.app/home-health-care-profit-margin
+Skilled home health care,9.8,14,,48.8,73123,,2.43,16.3,0.9,3.6,1.31,Yes,https://sumlino.app/home-health-care-profit-margin
 Software,15.9,,65.6,,,1.29,1.09,57.6,1.7,1.3,2.84,No,https://sumlino.app/software-profit-margin
 "Sporting goods, hobby and gift store",5.9,9.2,40.1,,,2.51,0.97,11.1,2.3,3.9,1.05,No,https://sumlino.app/sporting-goods-hobby-and-gift-store-profit-margin
-Staffing agency,6.1,,,66.2,71703,,,28.5,0.3,0.6,0.55,No,https://sumlino.app/staffing-agency-profit-margin
+Staffing agency,6.1,,,66.2,71703,,1.95,28.5,0.3,0.6,0.55,No,https://sumlino.app/staffing-agency-profit-margin
 "Therapy, chiropractic and other practitioners",14.1,,,41.5,106493,,,,1.4,5.7,1.56,No,https://sumlino.app/therapy-chiropractic-and-other-practitioners-profit-margin
 Travel agency,6.7,,,23.1,360164,2.49,1.97,53.5,3,0.6,2.21,No,https://sumlino.app/travel-agency-profit-margin
 Trucking,3,8.1,,23.3,250902,1.8,1.47,25.5,0.2,4.4,0.76,No,https://sumlino.app/trucking-profit-margin

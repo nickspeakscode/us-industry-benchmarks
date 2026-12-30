@@ -1,6 +1,6 @@
 # US industry benchmarks
 
-Profit margins, payroll, rent, marketing, cash and other figures for 74 US industries, as CSV files. They come from IRS tax return statistics for 2023 and the 2022 Economic Census. Every row names its source.
+Profit margins, payroll, rent, marketing, cash and other figures for 74 US industries, as CSV files. They come from the IRS, the Census Bureau, the Bureau of Labor Statistics and other US agencies. Every row names its source.
 
 Compiled by [Sumlino](https://sumlino.app/industry-benchmarks), software that helps accountants analyze and report on clients who use QuickBooks Online.
 
@@ -35,9 +35,13 @@ Compiled by [Sumlino](https://sumlino.app/industry-benchmarks), software that he
 | [days-sales-outstanding-by-industry.csv](data/days-sales-outstanding-by-industry.csv) | Receivables in days of sales. See the [ranking](https://sumlino.app/days-sales-outstanding-by-industry) | IRS 2023 |
 | [cash-on-hand-by-industry.csv](data/cash-on-hand-by-industry.csv) | Year-end cash in months of costs. See the [ranking](https://sumlino.app/cash-on-hand-by-industry) | IRS 2023 |
 
+### One file for each industry
+
+[data/by-industry](data/by-industry) holds the full set: 74 files and 21,819 figures, such as [plumbing-hvac.csv](data/by-industry/plumbing-hvac.csv). Each adds pay by role and state, wages by company size, profit of sole owners, debt, price changes, and firm counts. Every row gives the period, who it covers, the source and a link. See them as charts in the [benchmark library](https://sumlino.app/benchmark-library).
+
 ## Before you use them
 
-- **IRS figures cover S corporations.** Sole proprietors, partnerships and C corporations are not in them.
+- **IRS figures in the tables above cover S corporations.** Sole proprietors, partnerships and C corporations are not in them. In the files by industry, check the column `Who it covers`.
 - **They are totals for an industry, not the middle company.** Large firms count for more.
 - **Net margin is before income tax and after officer pay.** How an owner is paid moves it a lot.
 - **An empty cell is not zero.** The agency withheld the figure, it failed a quality check, or it does not fit the industry.
@@ -48,10 +52,12 @@ Compiled by [Sumlino](https://sumlino.app/industry-benchmarks), software that he
 - [IRS Statistics of Income, Corporation Income Tax Returns Complete Report, tax year 2023](https://www.irs.gov/statistics/soi-tax-stats-corporation-income-tax-returns-complete-report-publication-16)
 - [US Census Bureau, 2022 Economic Census, revenue size of firms](https://data.census.gov/table/ECNSIZE2022.EC2200SIZEREVFIRM)
 
+The files by industry also use the Bureau of Labor Statistics, other Census surveys, the Centers for Medicare & Medicaid Services and the SEC. Each row links to its source.
+
 ## Reuse
 
 Free to use. The source figures are US government data. Please credit this compilation as:
 
-> Sumlino, US industry benchmarks, from IRS Statistics of Income 2023 and the 2022 Economic Census. https://sumlino.app/industry-benchmarks
+> Sumlino, US industry benchmarks, from IRS, Census Bureau and Bureau of Labor Statistics figures. https://sumlino.app/industry-benchmarks
 
 Found a mistake? Open an issue. Last updated December 30, 2026.
